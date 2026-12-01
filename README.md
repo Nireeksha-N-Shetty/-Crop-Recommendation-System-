@@ -12,3 +12,23 @@ The main aim of this project is to support farmers in making better crop selecti
 Farmers often face difficulties in selecting the right crop because crop growth depends on soil nutrients, soil pH, temperature, humidity, and rainfall.
 Choosing an unsuitable crop may lead to poor crop growth and reduced production.
 This project uses Machine Learning to analyze soil and weather conditions and recommend a suitable crop.
+
+3. Objectives
+
+To analyze soil nutrients and weather conditions.
+
+To identify the relationship between soil characteristics and crops.
+
+To build a Machine Learning model for crop prediction.
+
+To compare Random Forest and Naive Bayes algorithms.
+
+To develop a simple and user-friendly Streamlit application.
+
+To help farmers make informed crop selection decisions.
+
+4. Dataset
+
+Dataset Name: Crop Recommendation Dataset
+Source: Kaggle
+Dataset Link: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
